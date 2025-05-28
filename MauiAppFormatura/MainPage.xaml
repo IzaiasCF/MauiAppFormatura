@@ -7,7 +7,7 @@
     <ContentPage.Background>
         <LinearGradientBrush StartPoint="0,1" EndPoint="1,0">
             <GradientStop Color="Purple" Offset="0.3" />
-            <GradientStop Color=" Red" Offset="1.1" />
+            <GradientStop Color="Red" Offset="1.1" />
         </LinearGradientBrush>
     </ContentPage.Background>
 
@@ -36,7 +36,7 @@
 
             <Label Text="Agende sua Formatura"
                    TextColor="white"/>
-            <Entry x:Name="Avançar" Placeholder="Selecione o Ano de Formação" />
+            <Entry x:Name="Avançar" Placeholder="Selecione a Data" />
 
             <Button Text="Avançar" Clicked="Button_Clicked" />
 
