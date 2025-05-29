@@ -6,4 +6,15 @@ public partial class Protegida : ContentPage
 	{
 		InitializeComponent();
 	}
+
+    private async void Button_Clicked(object sender, EventArgs e)
+    {
+		bool confirmacao = await DisplayAlert("Tem certeza?", "Sair do App?", "Sim", "Não");
+
+		if (confirmacao) 
+		{
+			SecureStorage.Default.Remove("usuario_logado");
+			App.Current.MainPage = login();
+		}
+    }
 }

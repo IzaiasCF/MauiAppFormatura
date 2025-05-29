@@ -18,7 +18,6 @@
             window.Height = 650;
 
             return window;
-
         }
 
     } // Fecha classe
