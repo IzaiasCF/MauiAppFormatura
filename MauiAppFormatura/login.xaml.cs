@@ -38,7 +38,7 @@ public partial class login : ContentPage
 			{
 				await SecureStorage.Default.SetAsync("usuario_logado", dados_digitados.Usuario);
 
-				App.Current.MainPage = new Protegida();
+                App.Current.MainPage = new Protegida();
 			} else 
 			{
 				throw new Exception("Usuário ou senha incorretos.");
