@@ -43,8 +43,6 @@ public partial class login : ContentPage
 			{
 				throw new Exception("Usuário ou senha incorretos.");
 			}
-
-
 		} catch (Exception ex) 
 		{
 			await DisplayAlert("Ops!", ex.Message, "Fechar");
